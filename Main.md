@@ -16,4 +16,4 @@
 
 
 gtk
- - g++ simple.cc -o simple `pkg-config gtkmm-3.0 --cflags --libs`
+ - g++ simple.cc -o simple `pkg-config gtkmm-3.0 --cflags --libs` -std=c++11
